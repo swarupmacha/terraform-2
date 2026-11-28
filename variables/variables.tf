@@ -45,8 +45,7 @@ variable "sg_cidr_blocks" {
 
 variable "sg_tags" {
     type = map
-    default = 
-    {
+    default = {
     Name = "allow all-terraform"
     Project = "roboshop"
     Terraform = "true"
