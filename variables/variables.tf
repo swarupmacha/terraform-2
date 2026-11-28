@@ -40,13 +40,16 @@ variable "sg_to_port" {
 
 variable "sg_cidr_blocks" {
     type = list
-    default = = ["0.0.0.0/0"]
+    default = ["0.0.0.0/0"]
 }
 
 variable "sg_tags" {
     type = map
+    default = 
+    {
     Name = "allow all-terraform"
     Project = "roboshop"
     Terraform = "true"
+    }
 }
 
