@@ -7,3 +7,11 @@ variable "instances" {
         user = "t1.small"
     }
 }
+
+variable "zone_id" {
+    default = "Z046389514UBT7Z0BGUFF"
+}
+
+variable "domain_name" {
+    default = "swarupmacha.online"
+}
