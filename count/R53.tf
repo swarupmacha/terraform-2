@@ -4,5 +4,5 @@ resource "aws_route53_record" "www" {
   name    = "${var.instance[count.index]}.${var.domain_name}"
   type    = "A"
   ttl     = 1
-  records = [aws_instance.example[count.index.private.ip]]
+  records = [aws_instance.example[count.index].private.ip]
 }
